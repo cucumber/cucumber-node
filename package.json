@@ -35,7 +35,7 @@
     "@babel/types": "^8.0.0",
     "@cucumber/ci-environment": "15.1.0",
     "@cucumber/core": "0.10.0",
-    "@cucumber/cucumber-expressions": "20.2.0",
+    "@cucumber/cucumber-expressions": "20.3.0",
     "@cucumber/gherkin": "43.1.2",
     "@cucumber/html-formatter": "25.0.1",
     "@cucumber/junit-xml-formatter": "0.17.0",
